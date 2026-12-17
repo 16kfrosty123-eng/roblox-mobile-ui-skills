@@ -33,7 +33,7 @@ You need:
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/16kfrosty123-eng/dsa.git
+git clone https://github.com/16kfrosty123-eng/roblox-mobile-ui-skills.git
 New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills" | Out-Null
 Copy-Item -Recurse -Force roblox-mobile-ui-skills\skills\mobile-ui-check, roblox-mobile-ui-skills\skills\mobile-ui-scale "$env:USERPROFILE\.claude\skills\"
 ```
@@ -41,7 +41,7 @@ Copy-Item -Recurse -Force roblox-mobile-ui-skills\skills\mobile-ui-check, roblox
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/16kfrosty123-eng/dsa.git
+git clone https://github.com/16kfrosty123-eng/roblox-mobile-ui-skills.git
 mkdir -p ~/.claude/skills
 cp -r roblox-mobile-ui-skills/skills/mobile-ui-check roblox-mobile-ui-skills/skills/mobile-ui-scale ~/.claude/skills/
 ```
