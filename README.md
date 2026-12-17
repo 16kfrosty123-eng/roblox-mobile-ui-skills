@@ -4,10 +4,10 @@ Two Claude Code skills for Roblox games whose UI looks **clunky on phones**: but
 
 | Before | After |
 | --- | --- |
-| ![Before: oversized HUD covering the screen](images/before.svg) | ![After: compact HUD with a clear centre](images/after.svg) |
-| UI covers about 46% of the screen. A quest card sits in the middle of the play area and the side buttons run into the thumbstick. | UI covers about 8% of the screen. The middle stays clear and every piece has breathing room. |
+| ![Before: desktop-sized HUD on a phone, covering half the screen](images/before.jpg) | ![After: scaled HUD with a clear play area](images/after.jpg) |
+| HUD covers **50%** of the screen. 9 pairs of pieces overlap, the quest card sits in the middle of the play area, the thumbstick is buried, and the Pets button runs off the bottom. | HUD covers **19%**. Nothing overlaps, the thumbstick and jump button are free, and the smallest text is still 12.7 px. |
 
-*The pictures are illustrations drawn to scale on a 750 x 381 phone screen (iPhone 17 Pro size in Studio's emulator). They are not screenshots of a real game.*
+These are real Roblox Studio captures in the iPhone 17 Pro emulator (750 x 381), on Roblox's Village template with a demo HUD. Both sides have the same elements. The *before* HUD is laid out at desktop size (1280 x 720) and shown 1:1 on the phone, which is the usual cause of clunky mobile UI. The *after* HUD is the same layout run through `mobile-ui-scale`: scaled by 0.53 from the screen size, with the quest card shrunk and moved to the top. The quest card's lower edge still dips a little into the centre window. Coverage was measured with the coverage part of `space-audit.lua`; overlaps and text size were counted with a short script run in the same session.
 
 ## What they do
 
@@ -87,5 +87,5 @@ skills/
   mobile-ui-scale/
     SKILL.md        how to scale, targets, readability rules
     scripts/space-audit.lua   coverage, centre, gap, modal and desktop-parity audit
-images/             before / after illustrations
+images/             before / after Studio screenshots
 ```
