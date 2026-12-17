@@ -89,3 +89,7 @@ skills/
     scripts/space-audit.lua   coverage, centre, gap, modal and desktop-parity audit
 images/             before / after Studio screenshots
 ```
+
+## License
+
+[MIT](LICENSE)
