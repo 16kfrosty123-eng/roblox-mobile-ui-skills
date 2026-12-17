@@ -1,4 +1,4 @@
-# Fix clunky Roblox mobile UI
+﻿# Fix clunky Roblox mobile UI
 
 Two Claude Code skills for Roblox games whose UI looks **clunky on phones**: buttons that are too big, menus that cover the screen, and pieces that overlap each other.
 
@@ -35,7 +35,7 @@ You need:
 ```powershell
 git clone https://github.com/16kfrosty123-eng/dsa.git
 New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills" | Out-Null
-Copy-Item -Recurse -Force dsa\skills\mobile-ui-check, dsa\skills\mobile-ui-scale "$env:USERPROFILE\.claude\skills\"
+Copy-Item -Recurse -Force roblox-mobile-ui-skills\skills\mobile-ui-check, roblox-mobile-ui-skills\skills\mobile-ui-scale "$env:USERPROFILE\.claude\skills\"
 ```
 
 ### macOS / Linux
@@ -43,7 +43,7 @@ Copy-Item -Recurse -Force dsa\skills\mobile-ui-check, dsa\skills\mobile-ui-scale
 ```bash
 git clone https://github.com/16kfrosty123-eng/dsa.git
 mkdir -p ~/.claude/skills
-cp -r dsa/skills/mobile-ui-check dsa/skills/mobile-ui-scale ~/.claude/skills/
+cp -r roblox-mobile-ui-skills/skills/mobile-ui-check roblox-mobile-ui-skills/skills/mobile-ui-scale ~/.claude/skills/
 ```
 
 ### No Git? Use the ZIP
